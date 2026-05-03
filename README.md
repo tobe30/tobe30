@@ -1,16 +1,28 @@
-## Hi there 👋
+                                         # Hi, I'm Tobe Marizu 👋
+                                            
+## 👨‍💻 About Me
+I'm a software engineer and problem solver based in Nigeria.  
+I focus mainly on backend development and enjoy building systems that solve real-world problems.
 
-<!--
-**tobe30/tobe30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Tech Stack
+- **Languages:** Python, JavaScript  
+- **Backend:** Django, Django REST Framework, Node.js, Express  
+- **Frontend:** React  
+- **Databases:** MongoDB, MySQL  
+- **Tools & Services:** Git, GitHub, Postman, AWS S3, Cloudinary  
 
-Here are some ideas to get you started:
+## 📌 What I'm Working On
+- Building and improving Elomaze  
+- Strengthening backend and system design skills  
+- Exploring scalable architectures  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+Take a look at my repositories to see what I’ve been working on.
+
+## 📫 Contact
+- Email: tobemarizu@gmail.com
+- Twitter/X: https://x.com/tobemarizu101
+
+---
+
+⭐️ Focused on building useful products and growing as an engineer.
