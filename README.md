@@ -1,4 +1,4 @@
-                                         # Hi, I'm Tobe Marizu 👋
+## Hi, I'm Tobe Marizu 👋
                                             
 ## 👨‍💻 About Me
 I'm a software engineer and problem solver based in Nigeria.  
